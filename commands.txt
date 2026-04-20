@@ -1,0 +1,20 @@
+my history:
+ 1404  helm create myapp
+ 1405  helm template myapp ./myapp
+ 1406  helm templete myapp ./myapp --set replicacount=3
+ 1407  helm template myapp ./myapp --set replicaCount=3
+ 1408  helm list
+ 1409  helm install my-inginx bitnami/nginx
+ 1410  helm list
+ 1411  helm upgrade myapp ./myapp --set replicacount=3
+ 1412  helm install myapp ./myapp
+ 1413  helm list
+ 1414  helm history myapp
+ 1415  helm upgrade myapp ./myapp --set replicacount=3
+ 1416  helm history myapp
+ 1417  helm rollback myapp 1
+ 1418  helm history myapp
+ 1419  kubectl get svc myapp
+ 1420  helm list
+ 1421  helm uninstall my-inginx
+ 1422  history
